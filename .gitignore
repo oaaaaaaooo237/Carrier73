@@ -1,0 +1,22 @@
+__pycache__/
+*.py[cod]
+*$py.class
+*.spec
+*.log
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+
+# Virtual Env
+venv/
+env/
+.env
+
+# IDE
+.vscode/
+.idea/
+
+# Database (optional - keep if you want to ship default data, ignore if user data)
+# score_data.db 
